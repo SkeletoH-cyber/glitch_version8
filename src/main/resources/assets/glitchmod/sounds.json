@@ -1,0 +1,302 @@
+{
+  "ambient.static": {
+    "sounds": [
+      {
+        "name": "glitchmod:ambient/static_0",
+        "volume": 1.0
+      },
+      {
+        "name": "glitchmod:ambient/static_1",
+        "volume": 1.0
+      },
+      {
+        "name": "glitchmod:ambient/static_2",
+        "volume": 1.0
+      }
+    ]
+  },
+  "ambient.buzz": {
+    "sounds": [
+      {
+        "name": "glitchmod:ambient/buzz_0",
+        "volume": 1.0
+      },
+      {
+        "name": "glitchmod:ambient/buzz_1",
+        "volume": 1.0
+      }
+    ]
+  },
+  "ambient.stutter": {
+    "sounds": [
+      {
+        "name": "glitchmod:ambient/stutter_0",
+        "volume": 1.0
+      },
+      {
+        "name": "glitchmod:ambient/stutter_1",
+        "volume": 1.0
+      },
+      {
+        "name": "glitchmod:ambient/stutter_2",
+        "volume": 1.0
+      }
+    ]
+  },
+  "ambient.data": {
+    "sounds": [
+      {
+        "name": "glitchmod:ambient/data_0",
+        "volume": 1.0
+      },
+      {
+        "name": "glitchmod:ambient/data_1",
+        "volume": 1.0
+      }
+    ]
+  },
+  "ambient.drone": {
+    "sounds": [
+      {
+        "name": "glitchmod:ambient/drone_0",
+        "volume": 1.0
+      },
+      {
+        "name": "glitchmod:ambient/drone_1",
+        "volume": 1.0
+      }
+    ]
+  },
+  "ambient.whisper": {
+    "sounds": [
+      {
+        "name": "glitchmod:ambient/whisper_0",
+        "volume": 1.0
+      },
+      {
+        "name": "glitchmod:ambient/whisper_1",
+        "volume": 1.0
+      },
+      {
+        "name": "glitchmod:ambient/whisper_2",
+        "volume": 1.0
+      }
+    ]
+  },
+  "ambient.tear": {
+    "sounds": [
+      {
+        "name": "glitchmod:ambient/tear_0",
+        "volume": 1.0
+      },
+      {
+        "name": "glitchmod:ambient/tear_1",
+        "volume": 1.0
+      }
+    ]
+  },
+  "ambient.heart": {
+    "sounds": [
+      {
+        "name": "glitchmod:ambient/heart_0",
+        "volume": 1.0
+      },
+      {
+        "name": "glitchmod:ambient/heart_1",
+        "volume": 1.0
+      }
+    ]
+  },
+  "ambient.pop": {
+    "sounds": [
+      {
+        "name": "glitchmod:ambient/pop_0",
+        "volume": 1.0
+      },
+      {
+        "name": "glitchmod:ambient/pop_1",
+        "volume": 1.0
+      }
+    ]
+  },
+  "scare.hit": {
+    "sounds": [
+      {
+        "name": "glitchmod:scare/hit_0",
+        "volume": 1.0
+      },
+      {
+        "name": "glitchmod:scare/hit_1",
+        "volume": 1.0
+      },
+      {
+        "name": "glitchmod:scare/hit_2",
+        "volume": 1.0
+      }
+    ]
+  },
+  "scare.scream": {
+    "sounds": [
+      {
+        "name": "glitchmod:scare/scream_0",
+        "volume": 1.0
+      },
+      {
+        "name": "glitchmod:scare/scream_1",
+        "volume": 1.0
+      }
+    ]
+  },
+  "scare.flash": {
+    "sounds": [
+      {
+        "name": "glitchmod:scare/flash_0",
+        "volume": 1.0
+      }
+    ]
+  },
+  "scare.final": {
+    "sounds": [
+      {
+        "name": "glitchmod:scare/final_0",
+        "volume": 1.0
+      }
+    ]
+  },
+  "voice": {
+    "sounds": [
+      {
+        "name": "glitchmod:voice/voice_0",
+        "volume": 1.0
+      },
+      {
+        "name": "glitchmod:voice/voice_1",
+        "volume": 1.0
+      },
+      {
+        "name": "glitchmod:voice/voice_2",
+        "volume": 1.0
+      },
+      {
+        "name": "glitchmod:voice/voice_3",
+        "volume": 1.0
+      },
+      {
+        "name": "glitchmod:voice/voice_4",
+        "volume": 1.0
+      },
+      {
+        "name": "glitchmod:voice/voice_5",
+        "volume": 1.0
+      },
+      {
+        "name": "glitchmod:voice/voice_6",
+        "volume": 1.0
+      },
+      {
+        "name": "glitchmod:voice/voice_7",
+        "volume": 1.0
+      }
+    ]
+  },
+  "siren": {
+    "sounds": [
+      {
+        "name": "glitchmod:scare/siren_0",
+        "volume": 1.0
+      }
+    ]
+  },
+  "entity.ambient": {
+    "sounds": [
+      {
+        "name": "glitchmod:entity/ambient_0",
+        "volume": 1.0
+      },
+      {
+        "name": "glitchmod:entity/ambient_1",
+        "volume": 1.0
+      }
+    ]
+  },
+  "entity.hurt": {
+    "sounds": [
+      {
+        "name": "glitchmod:entity/hurt_0",
+        "volume": 1.0
+      }
+    ]
+  },
+  "entity.teleport": {
+    "sounds": [
+      {
+        "name": "glitchmod:entity/teleport_0",
+        "volume": 1.0
+      }
+    ]
+  },
+  "minion.hurt": {
+    "sounds": [
+      {
+        "name": "glitchmod:entity/hurt_m",
+        "volume": 1.0
+      }
+    ]
+  },
+  "music.dark_1": {
+    "sounds": [
+      {
+        "name": "glitchmod:music/dark_1",
+        "stream": true
+      }
+    ]
+  },
+  "record.tape_1": {
+    "sounds": [
+      {
+        "name": "glitchmod:record/tape_1",
+        "stream": true
+      }
+    ]
+  },
+  "music.dark_2": {
+    "sounds": [
+      {
+        "name": "glitchmod:music/dark_2",
+        "stream": true
+      }
+    ]
+  },
+  "record.tape_2": {
+    "sounds": [
+      {
+        "name": "glitchmod:record/tape_2",
+        "stream": true
+      }
+    ]
+  },
+  "music.dark_3": {
+    "sounds": [
+      {
+        "name": "glitchmod:music/dark_3",
+        "stream": true
+      }
+    ]
+  },
+  "record.tape_3": {
+    "sounds": [
+      {
+        "name": "glitchmod:record/tape_3",
+        "stream": true
+      }
+    ]
+  },
+  "record.tape_4": {
+    "sounds": [
+      {
+        "name": "glitchmod:record/tape_4",
+        "stream": true
+      }
+    ]
+  }
+}

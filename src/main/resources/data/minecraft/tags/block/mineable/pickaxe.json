@@ -1,0 +1,26 @@
+{
+  "replace": false,
+  "values": [
+    "glitchmod:glitch_block",
+    "glitchmod:corrupted_stone",
+    "glitchmod:corrupted_bricks",
+    "glitchmod:void_block",
+    "glitchmod:glitch_lamp",
+    "glitchmod:static_glass",
+    "glitchmod:error_block",
+    "glitchmod:glitch_pillar",
+    "glitchmod:static_noise",
+    "glitchmod:rune_block",
+    "glitchmod:data_block",
+    "glitchmod:scanline_block",
+    "glitchmod:corrupted_dirt",
+    "glitchmod:corrupted_grass",
+    "glitchmod:hazard_block",
+    "glitchmod:chiseled_corrupted",
+    "glitchmod:void_glass",
+    "glitchmod:corrupted_bricks_stairs",
+    "glitchmod:corrupted_bricks_slab",
+    "glitchmod:corrupted_stone_stairs",
+    "glitchmod:corrupted_stone_slab"
+  ]
+}

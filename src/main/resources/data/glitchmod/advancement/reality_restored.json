@@ -1,0 +1,24 @@
+{
+  "display": {
+    "icon": {
+      "id": "glitchmod:reality_anchor"
+    },
+    "title": "Reality Restored",
+    "description": "Banish Glitch from your world.",
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "banished": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "banished"
+    ]
+  ],
+  "parent": "glitchmod:its_already_here"
+}

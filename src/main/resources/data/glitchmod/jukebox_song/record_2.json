@@ -1,0 +1,8 @@
+{
+  "sound_event": "glitchmod:record.tape_2",
+  "description": {
+    "text": "Recording 7 - It Learns"
+  },
+  "length_in_seconds": 50.0,
+  "comparator_output": 5
+}

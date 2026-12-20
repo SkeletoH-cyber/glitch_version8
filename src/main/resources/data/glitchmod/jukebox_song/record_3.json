@@ -1,0 +1,8 @@
+{
+  "sound_event": "glitchmod:record.tape_3",
+  "description": {
+    "text": "Recording 13 - The Door"
+  },
+  "length_in_seconds": 54.0,
+  "comparator_output": 6
+}

@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "glitchmod:corrupted_bricks_slab",
+    "glitchmod:corrupted_stone_slab",
+    "glitchmod:corrupted_planks_slab"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "music.menu": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "glitchmod:music/menu_1",
+        "stream": true
+      },
+      {
+        "name": "glitchmod:music/menu_2",
+        "stream": true
+      }
+    ]
+  }
+}

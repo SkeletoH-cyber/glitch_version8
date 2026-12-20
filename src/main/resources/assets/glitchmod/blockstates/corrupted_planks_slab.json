@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "glitchmod:block/corrupted_planks_slab"
+    },
+    "type=double": {
+      "model": "glitchmod:block/corrupted_planks"
+    },
+    "type=top": {
+      "model": "glitchmod:block/corrupted_planks_slab_top"
+    }
+  }
+}

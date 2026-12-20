@@ -1,0 +1,22 @@
+{
+  "providers": [
+    {
+      "type": "bitmap",
+      "file": "glitchmod:font/recipe.png",
+      "ascent": 8,
+      "height": 96,
+      "chars": [
+        "\ue000"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "glitchmod:font/cross.png",
+      "ascent": 8,
+      "height": 96,
+      "chars": [
+        "\ue001"
+      ]
+    }
+  ]
+}

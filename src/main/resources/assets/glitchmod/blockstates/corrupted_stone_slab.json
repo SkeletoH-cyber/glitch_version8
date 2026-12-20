@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "glitchmod:block/corrupted_stone_slab"
+    },
+    "type=double": {
+      "model": "glitchmod:block/corrupted_stone"
+    },
+    "type=top": {
+      "model": "glitchmod:block/corrupted_stone_slab_top"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "glitchmod:block/corrupted_stone",
+    "top": "glitchmod:block/corrupted_stone",
+    "side": "glitchmod:block/corrupted_stone"
+  }
+}
